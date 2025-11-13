@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SturdyClapVisuals</title>
+<style>
+  /* General Styles */
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+  body { background: #0a0a0a; color: #f0f0f0; line-height: 1.6; }
+  a { text-decoration: none; color: #39ff14; }
+  a:hover { color: #00f0ff; }
+  h1, h2, h3 { font-family: 'Arial Black', sans-serif; color: #39ff14; }
+
+  /* Navbar */
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 20px; background: #111; position: sticky; top: 0; z-index: 1000; }
+  nav .logo { font-size: 1.5em; font-weight: bold; }
+  nav ul { display: flex; list-style: none; }
+  nav ul li { margin-left: 20px; }
+  nav ul li a { font-weight: bold; transition: 0.3s; }
+  nav ul li a:hover { color: #00f0ff; }
+
+  /* Hero Section */
+  .hero { 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    text-align: center; 
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('Images/SCV LOGO.png') center/cover no-repeat; 
+  }
+  .hero h1 { font-size: 3em; margin-bottom: 20px; animation: glow 1.5s infinite alternate; }
+  .hero p { font-size: 1.2em; margin-bottom: 30px; }
+  .hero a { padding: 12px 30px; border: 2px solid #39ff14; color: #39ff14; border-radius: 5px; font-weight: bold; transition: 0.3s; }
+  .hero a:hover { background: #39ff14; color: #0a0a0a; }
+
+  @keyframes glow {
+    0% { text-shadow: 0 0 10px #39ff14; }
+    100% { text-shadow: 0 0 30px #00f0ff; }
+  }
+
+  /* Sections */
+  section { padding: 80px 20px; max-width: 1200px; margin: auto; }
+  section h2 { text-align: center; margin-bottom: 40px; font-size: 2.5em; }
+
+  /* About */
+  .about { text-align: center; max-width: 800px; margin: auto; }
+
+  /* Services */
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+  .service-card { background: #111; padding: 20px; border: 2px solid #39ff14; border-radius: 5px; transition: transform 0.3s, border-color 0.3s; }
+  .service-card:hover { transform: translateY(-5px); border-color: #00f0ff; }
+
+  /* Contact Form */
+  .contact-form { max-width: 600px; margin: auto; display: flex; flex-direction: column; }
+  .contact-form input, .contact-form textarea { padding: 12px; margin-bottom: 20px; border: 2px solid #39ff14; border-radius: 5px; background: #111; color: #f0f0f0; }
+  .contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: #00f0ff; }
+  .contact-form button { padding: 12px; border: 2px solid #39ff14; color: #39ff14; border-radius: 5px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+  .contact-form button:hover { background: #39ff14; color: #0a0a0a; }
+
+  /* Fiverr Button */
+  .fiverr-button { display:inline-block; padding:15px 30px; background:#39ff14; color:#0a0a0a; font-weight:bold; border-radius:8px; text-decoration:none; transition:0.3s; }
+  .fiverr-button:hover { background:#00f0ff; color:#0a0a0a; }
+
+  /* Footer */
+  footer { text-align: center; padding: 20px; background: #111; color: #888; }
+
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="logo">SturdyClapVisuals</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <h1>SturdyClapVisuals</h1>
+  <p>Creative, versatile visual content — photo, video, graphics, and more</p>
+  <a href="#services">See My Work</a>
+</section>
+
+<!-- About -->
+<section id="about">
+  <h2>About Me</h2>
+  <div class="about">
+    <p>Hey, I’m Brandon. I make clean, creative visual content that grabs attention. Whether you’re a streamer, content creator, business, or just want your visuals to stand out, I’ve got you covered.</p>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <h2>Services</h2>
+  <div class="services">
+    <div class="service-card">
+      <h3>Photo Editing</h3>
+      <p>Thumbnails, banners, and high-quality visuals for your projects.</p>
+    </div>
+    <div class="service-card">
+      <h3>Video Editing</h3>
+      <p>Cinematic edits, game clips, promotional videos, and more.</p>
+    </div>
+    <div class="service-card">
+      <h3>Graphics & Design</h3>
+      <p>Custom graphics, overlays, social media visuals, and creative projects.</p>
+    </div>
+    <div class="service-card">
+      <h3>Custom Requests</h3>
+      <p>Any other creative visual projects — just ask and I’ll make it happen.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form class="contact-form" action="https://formspree.io/f/xqawadlb" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="_replyto" placeholder="Your Email" required>
+    <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <div style="text-align:center; margin-top:30px;">
+    <p>Or reach me on Fiverr:</p>
+    <a href="https://www.fiverr.com/sturdyvisuals/buying?source=avatar_menu_profile" target="_blank" class="fiverr-button">
+      Fiverr Profile
+    </a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  &copy; 2025 SturdyClapVisuals. All rights reserved.
+</footer>
+
+</body>
+</html>
